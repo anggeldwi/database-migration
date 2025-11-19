@@ -13,16 +13,16 @@ func main() {
 
 	emrDB, err := db.ConnectDB(cfg.GetEmrDSN())
 	if err != nil {
-		log.Fatal("Gagal konek ke EMR:", err)
+		log.Fatal("Failed connect to EMR Db:", err)
 	}
 
 	simrsDB, err := db.ConnectDB(cfg.GetSimrsDSN())
 	if err != nil {
-		log.Fatal("Gagal konek ke SIMRS:", err)
+		log.Fatal("Failed connect to SIMRS Db:", err)
 	}
 
 	err = migrate.MigratePatients(emrDB, simrsDB)
 	if err != nil {
-		log.Fatal("Gagal migrasi:", err)
+		log.Fatal("Failed migration:", err)
 	}
 }
