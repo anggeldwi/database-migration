@@ -10,14 +10,14 @@ Follow these steps to install and set up the migration:
 1. **Clone the repository:**
 
    ```bash
-   git clone 
+   git clone https://github.com/anggeldwi/database-migration
 
    ```
 
 2. **Move to Cloned Repository Folder**
 
    ```bash
-   cd migration-project
+   cd database-migration
 
    ```
 
